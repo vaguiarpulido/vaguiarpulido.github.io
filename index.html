@@ -1,334 +1,332 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-
-	<!-- Tracking code -->
-	<script>var clicky_site_ids = clicky_site_ids || []; clicky_site_ids.push(101178072);</script>
-	<script async src="//static.getclicky.com/js"></script>
-	
-	<!-- Global site tag (gtag.js) - Google Analytics -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-77854110-2"></script>
-	<script>
+<!-- Tracking code -->
+<script>var clicky_site_ids = clicky_site_ids || []; clicky_site_ids.push(101178072);</script>
+<script async="" src="//static.getclicky.com/js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-77854110-2"></script>
+<script>
 	  window.dataLayer = window.dataLayer || [];
 	  function gtag(){dataLayer.push(arguments);}
 	  gtag('js', new Date());
 
 	  gtag('config', 'UA-77854110-2');
 	</script>
-
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>DSaCB Lab</title>
-
-    <!-- Bootstrap Core CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
-
-    <!-- Custom Fonts -->
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic,900,900italic' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css" type="text/css">
-
-    <!-- Plugin CSS -->
-    <link rel="stylesheet" href="css/animate.min.css" type="text/css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/creative.css" type="text/css">
-
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Data Science and Computational Biology Lab at the University of Miami. Research in the dark genome, precision oncology, neurogenetics and interpretable artificial intelligence." name="description"/>
+<meta content="Vanessa Aguiar-Pulido" name="author"/>
+<title>DSaCB Lab</title>
+<!-- Bootstrap Core CSS -->
+<link href="css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+<!-- Custom Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+<link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic,900,900italic" rel="stylesheet" type="text/css"/>
+<link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+<!-- Plugin CSS -->
+<link href="css/animate.min.css" rel="stylesheet" type="text/css"/>
+<!-- Custom CSS -->
+<link href="css/creative.css" rel="stylesheet" type="text/css"/>
+<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
+<style>
+/* Content organization additions; original Creative theme remains unchanged. */
+#about p { color: #fff; }
+.research-theme { margin-top: 48px; }
+.research-theme > h3 { margin: 0 0 10px; color: #f05f40; font-weight: 600; }
+.theme-intro { margin-bottom: 22px; }
+.project-grid, .member-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 36px; row-gap: 0; }
+.research-project, .member-profile { border-top: 1px solid #e6e6e6; padding: 20px 0 10px; scroll-margin-top: 75px; }
+.research-project h4, .member-profile h4 { font-weight: 600; line-height: 1.35; margin-top: 0; font-size: 19px; }
+.research-project p, .member-profile p { font-size: 15px; margin-bottom: 12px; }
+.research-project .project-links { font-family: 'Open Sans', sans-serif; font-size: 14px; }
+.funding-section { color: #fff; }
+.funding-heading { margin-top: 32px; font-weight: 600; }
+.award-list { list-style: none; padding: 0; margin: 0 0 25px; }
+.award-list li { border-bottom: 1px solid rgba(255,255,255,.38); padding: 14px 0; font-size: 15px; line-height: 1.55; }
+.award-meta { display: block; margin-top: 4px; font-family: 'Open Sans', sans-serif; font-size: 14px; color: #fff; }
+.award-project { color: #fff; font-size: 13px; text-decoration: underline; font-family: 'Open Sans', sans-serif; }
+.award-project:hover, .award-project:focus { color: #fff; }
+.award-disclosure, .alumni-disclosure { border-top: 1px solid rgba(255,255,255,.45); margin-top: 18px; padding: 16px 0 0; }
+.award-disclosure summary, .alumni-disclosure summary { font-family: 'Open Sans', sans-serif; font-weight: 600; font-size: 20px; cursor: pointer; }
+.award-disclosure[open] summary, .alumni-disclosure[open] summary { margin-bottom: 16px; }
+.funding-note { font-size: 13px; margin: 22px 0 0; }
+.pi-profile { margin-bottom: 24px; }
+.pi-profile h3 { font-weight: 600; }
+.member-role { font-family: 'Open Sans', sans-serif; font-weight: 600; }
+.member-group { margin: 18px 0 24px; }
+.member-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.alumni-disclosure { border-color: #e6e6e6; }
+.publication-section { border-top: 1px solid #eee; }
+#contact { border-top: 1px solid #eee; }
+@media(max-width: 767px) { .project-grid, .member-grid { grid-template-columns: 1fr; } .research-theme { margin-top: 36px; } }
 
-</head>
-
+/* Alternating section colors and readable funding panels. */
+.funding-panel { background: #fff; color: #333; border: 1px solid rgba(0,0,0,.09); border-radius: 5px; padding: 20px 28px; margin: 24px 0; }
+.funding-panel .funding-heading { color: #333; margin: 0 0 7px; font-size: 23px; }
+.funding-panel .award-list { margin: 0; }
+.funding-panel .award-list li { border-bottom: 1px solid #e6e6e6; padding: 14px 0; }
+.funding-panel .award-list li:last-child { border-bottom: 0; padding-bottom: 4px; }
+.funding-panel .award-meta { color: #555; }
+.funding-panel .award-project { color: #b23d24; }
+.funding-panel .award-project:hover, .funding-panel .award-project:focus { color: #82301e; }
+.funding-panel.award-disclosure { border-top: 1px solid rgba(0,0,0,.09); }
+.funding-panel.award-disclosure summary { color: #333; }
+.publication-section { color: #fff; border-top: 0; }
+.publication-section .service-box a { display: inline-flex; align-items: center; justify-content: center; min-height: 100px; max-width: 100%; background: transparent; padding: 0; border: 0; border-radius: 0; }
+.publication-section .service-box > i { display: block; }
+.publication-section .service-box img { max-width: 100%; height: auto; max-height: 100px; object-fit: contain; }
+.publication-section .service-box h3 { color: #fff; }
+#contact { border-top: 0; }
+.alumni-disclosure .member-profile p:last-child { margin-bottom: 0; }
+@media(max-width: 767px) { .funding-panel { padding: 18px; } }
+    </style>
+<style>
+/* Small, unframed portraits: replace the named JPEGs in img/members with actual photos. */
+.member-photo { display: block; width: 86px; height: 86px; object-fit: cover; border-radius: 50%; border: 0; box-shadow: none; margin: 0 0 14px; }
+.pi-profile .member-photo { width: 118px; height: 118px; margin: 0 auto 16px; }
+.member-profile { min-width: 0; padding-top: 22px; }
+.member-profile h4 { overflow-wrap: break-word; }
+@media (min-width: 768px) and (max-width: 991px) { .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.contact-symbol { width: 42px; height: 42px; display: inline-block; margin: 0 auto; vertical-align: middle; }
+</style>
+<style>
+/* Research publication link, visible alumni grid, alternating contact section. */
+.full-publications { text-align: center; margin: 38px 0 0; }
+.full-publications a { font-family: 'Open Sans', sans-serif; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.alumni-heading { margin-top: 48px; }
+.alumni-grid .member-profile p:last-child { margin-bottom: 0; }
+#contact.bg-primary { color: #fff; }
+#contact.bg-primary a { color: #fff; text-decoration: underline; }
+#contact.bg-primary .contact-symbol { color: #fff; }
+.member-photo { object-position: center 33%; }
+</style><style>
+/* Compact PI profile and transparent, orange-outlined membership groups. */
+.pi-profile { display:flex; align-items:center; gap:24px; max-width:850px; margin: 24px auto 32px; text-align:left; }
+.pi-profile .member-photo { width:112px; height:112px; flex:0 0 112px; margin:0; object-position:center; }
+.pi-profile .pi-info { min-width:0; flex:1; }
+.pi-profile h3 { margin:0 0 5px; font-size:23px; }
+.pi-profile p { margin:0 0 8px; font-size:15px; line-height:1.55; }
+.pi-profile p:last-child { margin-bottom:0; }
+.pi-email { color:#f05f40; font-weight:400; }
+.member-outline { background:transparent; border:1px solid #f05f40; border-radius:5px; padding:24px 28px 14px; margin:0 0 26px; }
+.member-outline:last-child { margin-bottom:0; }
+.member-outline .member-group { margin:0 0 18px; font-size:24px; font-weight:600; }
+.member-outline .member-grid { margin:0; }
+@media(max-width:767px) { .pi-profile { gap:15px; align-items:flex-start; margin:20px auto 25px; } .pi-profile .member-photo { width:76px; height:76px; flex-basis:76px; } .pi-profile h3 { font-size:20px; } .pi-profile p { font-size:14px; } .member-outline { padding:18px 16px 10px; } }
+</style><style>
+/* Research and award refinements; preserve the Creative theme palette. */
+#projects .research-project > p:not(.project-links), #projects .theme-intro { text-align:justify; hyphens:auto; }
+.full-publications a.btn { text-decoration:none; font-size:14px; font-weight:700; }
+.full-publications a.btn:hover,.full-publications a.btn:focus { color:#fff; }
+#funding .funding-panel { border:0; border-radius:6px; padding:24px 28px 26px; box-shadow:0 3px 12px rgba(96,40,27,.10); }
+#funding .funding-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; padding-bottom:16px; margin:0; border-bottom:1px solid #e7e2df; }
+.award-count { font:600 12px 'Open Sans',sans-serif; color:#666; white-space:nowrap; }
+#funding .award-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; margin:0; }
+#funding .award-list li { display:flex; flex-direction:column; border-bottom:1px solid #e7e2df; padding:19px 0; gap:7px; line-height:1.4; font-size:15px; }
+#funding .award-list li:nth-last-child(-n+2):nth-child(odd), #funding .award-list li:last-child { border-bottom:0; }
+#funding .award-list li > strong { font-family:'Open Sans',sans-serif; font-weight:600; font-size:15px; line-height:1.45; color:#292929; }
+#funding .award-sponsor { color:#b23d24; font:600 12px/1.5 'Open Sans',sans-serif; }
+#funding .award-meta { display:flex; flex-wrap:wrap; align-items:center; gap:5px 10px; color:#646464; font:400 12px/1.45 'Open Sans',sans-serif; margin:0; }
+#funding .award-role { color:#4b4b4b; font-weight:600; border-left:1px solid #ddd; padding-left:10px; }
+#funding .award-project { align-self:flex-start; margin-top:auto; padding-top:4px; text-decoration:none; font-size:12px; color:#ad3e27; }
+#funding .award-project:hover { text-decoration:underline; }
+#funding .award-disclosure { padding:0 28px; }
+#funding .award-disclosure summary { list-style:none; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:18px 0; font-size:17px; margin:0; }
+#funding .award-disclosure summary::-webkit-details-marker { display:none; }
+#funding .award-disclosure summary:after { content:'+'; font-size:25px; line-height:1; color:#f05f40; font-weight:400; }
+#funding .award-disclosure[open] summary:after { content:'−'; }
+#funding .award-disclosure[open] .award-list { border-top:1px solid #e7e2df; padding-bottom:10px; }
+@media(max-width:767px) { #funding .award-list {grid-template-columns:1fr;} #funding .funding-panel {padding:19px 20px;} #funding .award-disclosure {padding:0 20px;} #funding .award-list li:nth-last-child(2):nth-child(odd) {border-bottom:1px solid #e7e2df;} }
+</style><style>/* Supplied lab logo in the existing navigation bar. */
+#mainNav .navbar-brand { padding:3px 15px; display:flex; align-items:center; height:50px; }
+.navbar-brand .lab-brand-logo {display:block;width:auto;height:44px;max-width:110px;object-fit:contain;}
+.pi-email {font-weight:400;}
+</style><style>/* Keep the original scrolled navigation styling at all scroll positions. */
+#mainNav.navbar-default, #mainNav.navbar-default.affix {background-color:#fff;border-color:rgba(34,34,34,.05);}
+#mainNav.navbar-default .nav > li > a, #mainNav.navbar-default .nav > li > a:focus {color:#222;}
+#mainNav.navbar-default .nav > li > a:hover, #mainNav.navbar-default .nav > li > a:focus:hover {color:#f05f40;}
+#mainNav.navbar-default .nav > li.active > a {color:#f05f40!important;}
+#mainNav.navbar-default .navbar-brand {color:#f05f40;}
+</style><style>/* Additional breathing room for the hero and overview calls to action. */
+header .header-content .header-content-inner hr { margin: 48px auto 52px; }
+#about .btn[href="#projects"] { margin-top: 25px; }
+@media (max-width: 767px) { header .header-content .header-content-inner hr { margin: 38px auto 42px; } #about .btn[href="#projects"] { margin-top: 20px; } }
+</style><style>/* Keep the group photograph clear of the hero text and call to action. */
+header { min-height:max(100vh, 740px); display:flex; flex-direction:column; background-position:center center; }
+header .header-content { position:relative; top:auto; transform:none; -webkit-transform:none; -ms-transform:none; display:flex; flex:1; padding:100px 50px 55px; }
+header .header-content .header-content-inner { display:flex; flex:1; flex-direction:column; align-items:center; width:100%; max-width:1100px; }
+header .header-content .header-content-inner h1 { margin:0; text-shadow:0 2px 8px rgba(0,0,0,.7); }
+header .header-content .header-content-inner hr { margin:42px auto 0; width:50px; flex-shrink:0; }
+header .header-content .header-content-inner .btn { margin-top:auto; }
+@media(max-width:767px) {
+ header { min-height:max(625px, calc(100vw * .75 + 340px)); background-size:100% auto; background-repeat:no-repeat; background-color:#252a28; background-position:center 65%; }
+ header .header-content { padding:76px 15px 28px; }
+ header .header-content .header-content-inner h1 { font-size:clamp(23px, 5.8vw, 34px); }
+ header .header-content .header-content-inner hr { margin:23px auto 0; }
+}
+</style><style>
+/* Keep the full portrait visible with a little breathing room. */
+.member-photo.portrait-inset { box-sizing: border-box; object-fit: contain; object-position: center; padding: 9px; background: #f1f1f1; }
+</style></head>
 <body id="page-top">
-
-    <nav id="mainNav" class="navbar navbar-default navbar-fixed-top">
-        <div class="container-fluid">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand page-scroll" href="#page-top">DSaCB Lab</a>
-            </div>
-
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li>
-                        <a class="page-scroll" href="#about">Research</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#services">Publications</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#portfolio">Downloads</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container-fluid -->
-    </nav>
-
-    <header>
-        <div class="header-content">
-            <div class="header-content-inner">
-		    <h1>Data Science and Computational Biology Lab</h1>
-                <hr>
-                <p><strong>PI: VANESSA AGUIAR-PULIDO</strong><br/>Assistant Professor, University of Miami <br/> Adjunct Assistant Professor, Weill Cornell Medicine <br/> Ph.D. in Computer Science</p>
-                <a href="#about" class="btn btn-primary btn-xl page-scroll">Find Out More</a>
-            </div>
-        </div>
-    </header>
-
-    <section class="bg-primary" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 text-center">
-                    <h2 class="section-heading">Research</h2>
-                    <hr class="light">
-                    <p class="text-faded text-justify">Dr. Vanessa Aguiar-Pulido is an Assistant Professor at the University of Miami. She holds an appointment in the Dept. of Computer Science and the Dept. of Informatics and Health Data Science, and is a member of the Sylvester Comprehensive Cancer Center. She is also an Adjunct Assistant Prof. of Neuroscience at Weill Cornell Medicine.
-                Dr. Aguiar-Pulido is passionate about problem solving in biomedical research, with a focus on developing AI-based approaches that will impact diagnosis and therapeutics of rare and complex genetic disorders. Her background and interests include machine learning, artificial intelligence, genetics, neuroscience, cancer, computational biology and omics in general.</p> 
-                    <p class="text-faded text-justify">Her lab is at the interface of Computer Science and Biomedical Sciences, and her research focuses on studying the role of the dark genome in disease, understanding the underlying genetic causes of monogenic and complex disorders, and how these findings can be applied to clinical practice.</p>
-		    <p class="text-faded text-justify">The advent of high-throughput sequencing technologies has ushered in a new era of genetic inquiry, decreasing the economic costs and turnaround time notably. However, with this growth of 'omic' data, computational challenges arise. Not only the volume of data is increasing but also the dimensionality, expanding the search space exponentially. As a result, many problems involve such a large set of possible solutions that finding the optimal one in a reasonable amount of time is not feasible. Therefore, developing new approaches for 'intelligent' data analysis is necessary. The work of Dr. Aguiar-Pulido shows how artificial intelligence can be applied to identify potential genetic risk factors in complex genetic disorders (i.e., those that require genetic predisposition and environmental factors for the patient to develop the disease). As part of her research, she has developed methods based on evolutionary computation and strategies using machine learning for candidate gene analysis and identification. In her most recent work, she devised a comprehensive approach that uses machine learning (more specifically, embedded feature selection) to pinpoint biological pathways affected in structural birth defects employing ethnically diverse cohorts. Approaches such as the latter are fundamental to further human disease research in the age of precision medicine.</p>
-		    <p class="text-faded text-justify">Funded projects:
-			<ul class="text-faded text-justify" style="list-style-type:square;">
-			  <li><a href="https://reporter.nih.gov/project-details/10978394" target="_blank" style="color:white"><u>Poison exons in epilepsy and neurodevelopment (2024-2029). NIH (Subaward PI)</u></a></li>
-			  <li>When AI Sees and Says: Making Multimodal AI Understandable and Aligned with Humans (2026-2027). University of Miami (Co-PI)</li>
-			  <li>Feasibility of Self-Applied Vagus Nerve Stimulation for Chemotherapy Induced Peripheral Neuropathy (2025-2026). Sylvester Comprehensive Cancer Center, University of Miami (Co-PI)</li>
-			  <li>Understanding Alzheimer disease: Exploring genetic and non-genetic factors in risk and protection (2024-2026). COINS (Co-Investigator)</li>
-			  <li>Using AI to Predict Real Time Speech and Dis/Ability in Diverse Inclusive Preschool Classrooms (2024-2026). University of Miami (PI)</li>
-			  <li>Devising interpretable biologically-inspired AI techniques for medical imaging (2024-2025). University of Miami (PI)</li>
-			  <li>Center for Accelerated Real Time Analytics (CARTA) (2021-2022). NSF (Project Leader)</li>
-			  <li><a href="https://epimvp.med.umich.edu/" target="_blank" style="color:white"><u>Epilepsy Multiplatform Variant Prediction (2020-2025). NIH (Subaward PI)</u></a></li>
-			  <li><a href="https://grantome.com/grant/NIH/R01-NS105477-03" target="_blank" style="color:white"><u>Progenitor regulation underlying cortical interneuron specification (2018-2023). NIH (Key Personnel)</u></a></li>
-			  <li><a href="https://grantome.com/grant/NIH/P01-HD067244-06A1" target="_blank" style="color:white"><u>Risk Genes and Environmental Interactions in Neural Tube Defects (2018-2023). NIH (Researcher)</u></a></li>
-			  <li>Hybrid sequencing for improved genetic diagnosis in clinical settings (2019-2020). Sackler Research Grant (Principal Investigator)</li>
-			</ul><br/>
-		    </p>
-		    <a href="#services" class="btn btn-default btn-xl page-scroll">View Publications</a>
-                    <!--<a href="https://www.linkedin.com/in/vanessaaguiarpulido" class="btn btn-default btn-xl" target="_blank">Check out my LinkedIn profile!</a>-->
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="services">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Publications</h2>
-                    <hr class="primary">
-                    <p></p>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x wow bounceIn text-primary"><a href="http://scholar.google.com/citations?user=3RHdR2EAAAAJ&hl=en" target="_blank"><img src="img/logos/Google-Scholar.png" height="100em"/></a></i>
-                        <h3>Google Scholar</h3>
-                        <!--<p class="text-muted">Our templates are updated regularly so they don't break.</p>-->
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x wow bounceIn text-primary" data-wow-delay=".1s"><a href="https://www.researchgate.net/profile/Vanessa_Aguiar-Pulido/" target="_blank"><img src="img/logos/ResearchGate.png" height="100em"/></a></i>
-                        <h3>Research Gate</h3>
-                        <!--<p class="text-muted">You can use this theme as is, or you can make changes!</p>-->
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x wow bounceIn text-primary" data-wow-delay=".2s"><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=aguiar+pulido" target="_blank"><img src="img/logos/PubMed.png" height="100em"/></a></i>
-                        <h3>PubMed</h3>
-                        <!--<p class="text-muted">We update dependencies to keep things fresh.</p>-->
-                    </div>
-                </div>
-                <!--<div class="col-lg-3 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x fa-heart wow bounceIn text-primary" data-wow-delay=".3s"></i>
-                        <h3>Made with Love</h3>
-                        <p class="text-muted">You have to make your websites with love these days!</p>
-                    </div>
-                </div>-->
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-            	<p>&nbsp;</p>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-        			<div class="col-lg-8 col-lg-offset-2 text-center">
-                		<!--<a href="https://vaguiarpulido.wordpress.com/publications/" class="btn btn-primary btn-xl" target="_blank">See the full list of publications!</a>-->
-                		<a href="#portfolio" class="btn btn-primary btn-xl page-scroll">Download CV</a>
-                		
-                	</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="no-padding" id="portfolio">
-        <div class="container-fluid">
-            <div class="row no-gutter">
-                <div class="col-lg-4 col-sm-6">
-                    <a href="docs/CV_Vanessa_Aguiar-Pulido.pdf" class="portfolio-box" target="_blank">
-                        <img src="img/portfolio/1b.jpg" class="img-responsive" alt="" width="100%">
-                        <div class="portfolio-box-caption">
-                            <div class="portfolio-box-caption-content">
-                                <!--<div class="project-category text-faded">
-                                    Category
-                                </div>-->
-                                <div class="project-name">
-                                    <!--Resume-->
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <a href="docs/CV_Vanessa_Aguiar-Pulido.pdf" class="portfolio-box" target="_blank">
-                        <img src="img/portfolio/2b.jpg" class="img-responsive" alt="" height="70%">
-                        <div class="portfolio-box-caption">
-                            <div class="portfolio-box-caption-content">
-                                <!--<div class="project-category text-faded">
-                                    Category
-                                </div>-->
-                                <div class="project-name">
-                                    Full CV
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <a href="docs/CV_Vanessa_Aguiar-Pulido.pdf" class="portfolio-box">
-                        <img src="img/portfolio/4b.jpg" class="img-responsive" alt="">
-                        <div class="portfolio-box-caption">
-                            <div class="portfolio-box-caption-content">
-                                <!--<div class="project-category text-faded">
-                                    Category
-                                </div>-->
-                                <div class="project-name">
-                                    <!--Statement of research-->
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-
-                <!--
-                <div class="col-lg-4 col-sm-6">
-                    <a href="#" class="portfolio-box">
-                        <img src="img/portfolio/4.jpg" class="img-responsive" alt="">
-                        <div class="portfolio-box-caption">
-                            <div class="portfolio-box-caption-content">
-                                <div class="project-category text-faded">
-                                    Category
-                                </div>
-                                <div class="project-name">
-                                    Project Name
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <a href="#" class="portfolio-box">
-                        <img src="img/portfolio/5.jpg" class="img-responsive" alt="">
-                        <div class="portfolio-box-caption">
-                            <div class="portfolio-box-caption-content">
-                                <div class="project-category text-faded">
-                                    Category
-                                </div>
-                                <div class="project-name">
-                                    Project Name
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <a href="#" class="portfolio-box">
-                        <img src="img/portfolio/6.jpg" class="img-responsive" alt="">
-                        <div class="portfolio-box-caption">
-                            <div class="portfolio-box-caption-content">
-                                <div class="project-category text-faded">
-                                    Category
-                                </div>
-                                <div class="project-name">
-                                    Project Name
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>-->
-            </div>
-        </div>
-    </section>
-    <!--<aside class="bg-dark">
-     	<div class="container text-center">
-           	<div class="call-to-action">
-           	    <a href="#" class="btn btn-default btn-xl wow tada">Download Now!</a>
-          	</div>
-       	</div>
-   	</aside>-->
-    <section id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 text-center">
-                    <h2 class="section-heading">Let's get in touch!</h2>
-                    <hr class="primary">
-                    <p>Interested in collaborating or knowing more about my lab's work? That's great! Feel free to contact me and I will get back to you as soon as possible!</p>
-                </div>
-                <div class="col-lg-4 col-lg-offset-2 text-center">
-                    <i class="fa fa-phone fa-3x wow bounceIn"></i>
-                    <p>+1 (305) 284-9293</p>
-                </div>
-                <div class="col-lg-4 text-center">
-                    <i class="fa fa-envelope-o fa-3x wow bounceIn" data-wow-delay=".1s"></i>
-                    <p>vanessa[at]cs.miami.edu</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="js/jquery.easing.min.js"></script>
-    <script src="js/jquery.fittext.js"></script>
-    <script src="js/wow.min.js"></script>
-
-    <!-- Custom Theme JavaScript -->
-    <script src="js/creative.js"></script>
-
-
+<nav class="navbar navbar-default navbar-fixed-top" id="mainNav">
+<div class="container-fluid">
+<!-- Brand and toggle get grouped for better mobile display -->
+<div class="navbar-header">
+<button class="navbar-toggle collapsed" data-target="#bs-example-navbar-collapse-1" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+<a aria-label="DSaCB Lab — Home" class="navbar-brand page-scroll" href="#page-top"><img alt="DSaCB Lab" class="lab-brand-logo" height="44" src="img/logos/dsacb-logo.jpg" width="86"/></a>
+</div>
+<!-- Collect the nav links, forms, and other content for toggling -->
+<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+<ul class="nav navbar-nav navbar-right">
+<li>
+<a class="page-scroll" href="#about">Overview</a>
+</li>
+<li>
+<a class="page-scroll" href="#projects">Research</a>
+</li>
+<li>
+<a class="page-scroll" href="#funding">Funding</a>
+</li>
+<li>
+<a class="page-scroll" href="#members">Members</a>
+</li>
+</ul>
+</div>
+<!-- /.navbar-collapse -->
+</div>
+<!-- /.container-fluid -->
+</nav>
+<header>
+<div class="header-content">
+<div class="header-content-inner">
+<h1>Data Science and Computational Biology Lab</h1>
+<a class="btn btn-primary btn-xl page-scroll" href="#about">Find Out More</a>
+</div>
+</div>
+</header>
+<section class="bg-primary" id="about">
+<div class="container"><div class="row"><div class="col-lg-8 col-lg-offset-2 text-center">
+<h2 class="section-heading">Overview</h2><hr class="light"/>
+<p class="text-justify">The Data Science and Computational Biology Lab (DSaCB Lab) works at the interface of computer science and biomedical sciences. We develop artificial intelligence and computational biology approaches to uncover the mechanisms of human disease, with a particular interest in the dark genome — regions of the genome whose functions and contributions to disease remain poorly understood.</p>
+<p class="text-justify">Our research spans non-coding variation and RNA splicing, repeat expansions, single-cell and long-read transcriptomics, and the genetic architecture of rare and complex disorders. In parallel, we develop interpretable, biologically-inspired and human-aligned AI methods, with applications in precision oncology, neurogenetics and clinical research. By working closely with basic scientists and clinicians, we seek to connect computational discoveries with biological understanding and, ultimately, improved diagnosis and treatment.</p>
+<a class="btn btn-default btn-xl page-scroll" href="#projects">Explore our research</a>
+</div></div></div>
+</section>
+<section class="research-projects" id="projects">
+<div class="container">
+<div class="text-center"><h2 class="section-heading">Research Directions</h2><hr class="primary"/></div>
+<div class="research-theme"><h3>The dark genome and precision oncology</h3><p class="text-muted theme-intro">Understanding the genomic regions and RNA processing mechanisms that are often overlooked in disease research.</p><div class="project-grid">
+<article class="research-project" id="intron-architecture"><h4>AI-driven intron taxonomy and non-coding variation</h4><p>We use sequence-based AI and genomic annotations to characterize the diversity of human introns, including those removed by the minor spliceosome. Our goal is to identify biologically meaningful intron classes and investigate how intronic variation and aberrant RNA splicing may contribute to disease. This work connects genomic sequence, RNA processing and clinical phenotypes.</p></article>
+<article class="research-project" id="mds"><h4>Single-cell and long-read transcriptomics in myelodysplastic syndromes (MDS)</h4><p>MDS encompasses a heterogeneous group of myeloid neoplasms. We aim to integrate single-cell transcriptomic profiles with long-read RNA sequencing to resolve cell populations, transcriptional states and isoform-level variation, and to identify patient subgroups that could refine disease stratification.</p></article>
+<article class="research-project" id="myeloid"><h4>AI for myeloid malignancy classification and aging</h4><p>We develop computational approaches to characterize the cellular and molecular heterogeneity of myeloid malignancies, including chronic myelomonocytic leukemia (CMML). Our collaborative work integrates machine learning and single-cell RNA sequencing to explore classification across myeloid diseases. We also investigate molecular signatures of aging across pediatric and adult acute myeloid leukemia (AML).</p></article>
+</div></div>
+<div class="research-theme"><h3>Neurogenetics and the genetic architecture of disease</h3><p class="text-muted theme-intro">Discovering mechanisms of rare and complex genetic disorders beyond conventional coding variation.</p><div class="project-grid">
+<article class="research-project" id="poison"><h4>Poison exons in neurodevelopment and disease</h4><p>Poison exons can introduce premature termination codons into transcripts, often leading to nonsense-mediated decay and altered gene expression. We investigate how dysregulation of poison exon inclusion and exclusion may contribute to neurodevelopmental disorders, including epilepsy, as well as cancer, using computational and transcriptomic approaches.</p></article>
+<article class="research-project" id="repeats"><h4>The repeat expansion landscape of epilepsy</h4><p>Tandem repeat expansions are difficult to detect and interpret with conventional variant analysis, and may explain a subset of genetically unresolved epilepsies. We develop and apply computational approaches to identify, prioritize and interpret these variants. Building on our RExPRT pathogenicity prediction tool, we investigate the contribution of repeat expansions to the genetic architecture of epilepsy.</p><p class="project-links"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=RExPRT%3A+a+machine+learning+tool+to+predict+pathogenicity+of+tandem+repeat+loci" rel="noopener" target="_blank">RExPRT (Genome Biology, 2024)</a></p></article>
+<article class="research-project" id="epipred"><h4>Gene-specific variant interpretation in epilepsy</h4><p>Through the Epilepsy Multiplatform Variant Prediction (EpiMVP) collaboration, we developed gene-specific machine learning approaches to help resolve variants of uncertain significance. EpiPred integrates features relevant to the epilepsy-associated gene STXBP1 to prioritize likely pathogenic missense variants, complementing functional evidence and clinical interpretation.</p><p class="project-links"><a href="https://doi.org/10.1172/JCI207160" rel="noopener" target="_blank">EpiPred (JCI, 2026)</a>  ·  <a href="https://epimvp.med.umich.edu/" rel="noopener" target="_blank">EpiMVP</a></p></article>
+<article class="research-project" id="ntd"><h4>Complex genetics of neural tube defects</h4><p>We investigate how rare coding variants, structural variation and regulatory genomic elements contribute to neural tube defects such as spina bifida. Our work integrates systems biology, machine learning and multi-omic data, with particular attention to genetic risk across understudied ancestries.</p><p class="project-links"><a href="https://doi.org/10.1073/pnas.2106844118" rel="noopener" target="_blank">PNAS (2021)</a></p></article>
+<article class="research-project" id="rare"><h4>Rare disease gene discovery and variation beyond the exome</h4><p>In collaboration with clinical and human genetics teams, we develop computational strategies for identifying disease-associated genes and interpreting genomic variation in non-syndromic deafness and hereditary spastic paraplegia. We focus on genetic mechanisms that can remain unresolved by conventional analysis.</p></article>
+<article class="research-project" id="neurodevelopment"><h4>Single-cell profiling in neurodevelopment</h4><p>We use single-cell RNA sequencing to investigate how neural progenitors in the medial ganglionic eminence acquire distinct interneuron identities during brain development. By examining gene expression dynamics and developmental trajectories, we seek to understand the molecular programs underlying interneuron fate decisions.</p><p class="project-links"><a href="https://doi.org/10.1145/3765612.3767775" rel="noopener" target="_blank">ACM BCB (2025)</a></p></article>
+<article class="research-project" id="alzheimer"><h4>Genetic and non-genetic contributors to Alzheimer disease</h4><p>Our collaborative research explores genetic susceptibility and protective factors in Alzheimer disease, including pathway-based polygenic risk scores, machine learning and the relationship between genetic architecture and cognitive outcomes.</p><p class="project-links"><a href="https://doi.org/10.1002/alz.091886" rel="noopener" target="_blank">Alzheimer’s &amp; Dementia (2024)</a></p></article>
+</div></div>
+<div class="research-theme"><h3>Interpretable and biologically inspired AI</h3><p class="text-muted theme-intro">Developing AI methods that are not only accurate, but also understandable and aligned with human reasoning.</p><div class="project-grid">
+<article class="research-project" id="astrocytes"><h4>Astrocyte-inspired neural networks</h4><p>Inspired by the role of astrocytes in biological information processing, we investigate computational mechanisms that modulate artificial neural networks. Our work explores how astrocyte-inspired modulation can affect the representations and explainability of convolutional networks and vision transformers, including training-free approaches.</p><p class="project-links"><a href="https://doi.org/10.1109/CVPRW67362.2025.00011" rel="noopener" target="_blank">CVPR Workshops (2025)</a>  ·  <a href="https://openreview.net/forum?id=EwCojmDLDE" rel="noopener" target="_blank">NeurIPS Workshop (2024)</a></p></article>
+<article class="research-project" id="human-ai"><h4>Human-aligned explainability and multimodal AI</h4><p>We study how vision transformers and multimodal AI systems use information and whether their explanations are meaningful to humans. Our work evaluates explainability methods from complementary perspectives, including spatial agreement and human alignment, and investigates how visual explanations relate to model behavior. We have also explored multimodal AI for skin disease classification.</p><p class="project-links"><a href="https://doi.org/10.1109/ICMLA61862.2024.00245" rel="noopener" target="_blank">ICMLA (2024)</a>  ·  <a href="https://drive.google.com/file/d/1r5A1Kw0QdENTV68IZYRR2Tby2uz16U-n/view" rel="noopener" target="_blank">NeurIPS Workshop (2023)</a></p></article><article class="research-project" id="mechanistic"><h4>Mechanistic interpretability of transformer models</h4><p>We investigate the internal mechanisms of vision and multimodal transformers to understand how learned representations and computational components contribute to model behavior. Our research focuses on uncovering the principles governing how these models organize, contextualize and integrate information. We study how internal representations and attention mechanisms emerge and evolve with task demands, input statistics, training and adaptation. We explore how targeted interventions in these mechanisms can influence model decisions, robustness and interpretability.</p></article>
+</div></div>
+<div class="research-theme"><h3>Translational AI and health data science</h3><p class="text-muted theme-intro">Collaborating across disciplines to address practical biomedical and clinical questions.</p><div class="project-grid">
+<article class="research-project" id="radiotherapy"><h4>AI for precision radiotherapy</h4><p>In collaboration with radiation oncology and medical physics teams, we investigate machine learning approaches to predict treatment-related toxicity. Our work includes dosimetry- and radiation quality-based prediction of acute oral mucositis in head and neck proton therapy. We also explore the potential of AI for early detection and prediction of radiation-related injury.</p></article>
+<article class="research-project" id="vagus"><h4>Vagus nerve stimulation and peripheral neuropathy</h4><p>We collaborate on studies of non-invasive auricular vagus nerve stimulation for peripheral neuropathy, including chemotherapy-induced peripheral neuropathy in cancer survivors and HIV-associated neuropathy in older adults. Computational analysis helps characterize treatment response and investigate factors associated with clinical outcomes.</p></article>
+<article class="research-project" id="preschool"><h4>AI for developmental and behavioral phenotyping</h4><p>We develop machine learning methods to characterize speech, movement and social behavior in naturalistic preschool classrooms, including those attended by children with autism spectrum disorder. This work uses objectively measured behavioral data to investigate developmental differences and support inclusive learning environments.</p><p class="project-links"><a href="https://doi.org/10.52591/lxai202312105" rel="noopener" target="_blank">NeurIPS Workshop (2023)</a></p></article>
+<article class="research-project" id="ocular"><h4>Few-shot learning for rare ocular diseases</h4><p>We investigate image classification in settings where only a small number of labeled examples are available. Our approach combines an ensemble of pretrained feature extractors with a statistical classifier to recognize rare ocular diseases.</p><p class="project-links"><a href="https://doi.org/10.1109/ICMLA58977.2023.00323" rel="noopener" target="_blank">ICMLA (2023)</a></p></article></div></div>
+<p class="full-publications"><a class="btn btn-primary btn-xl" href="https://scholar.google.com/citations?hl=en&amp;user=3RHdR2EAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" rel="noopener" target="_blank">Full list of publications</a></p></div>
+</section>
+<section class="bg-primary funding-section" id="funding">
+<div class="container"><div class="row"><div class="col-lg-10 col-lg-offset-1">
+<div class="text-center"><h2 class="section-heading">Funded Research</h2><hr class="light"/></div>
+<div class="funding-panel"><h3 class="funding-heading">Active awards<span class="award-count">9 awards</span></h3><ul class="award-list">
+<li><span class="award-sponsor">FACCA · Pilot Award</span><strong>Integrating single-cell and long-read transcriptomics to refine MDS stratification</strong><span class="award-meta"><span class="award-dates">Jan 2027 – Jan 2028</span><span class="award-role">PI (Contact PI)</span></span><a class="award-project page-scroll" href="#mds">Related research →</a></li>
+<li><span class="award-sponsor">FACCA · Pilot Award</span><strong>Defining the aging clock from pediatric to adult acute myeloid leukemia</strong><span class="award-meta"><span class="award-dates">Jan 2027 – Jan 2028</span><span class="award-role">Co-I</span></span><a class="award-project page-scroll" href="#myeloid">Related research →</a></li>
+<li><span class="award-sponsor">American Epilepsy Society · Junior Investigator Award</span><strong>Beyond SNVs: The Repeat Expansion Landscape of Epilepsy</strong><span class="award-meta"><span class="award-dates">Jul 2026 – Jun 2027</span><span class="award-role">Sole PI</span></span><a class="award-project page-scroll" href="#repeats">Related research →</a></li>
+<li><span class="award-sponsor">University of Miami · Provost’s Research Award (UM-PRA-2026-7226)</span><strong>When AI Sees and Says: Making Multimodal AI Understandable and Aligned with Humans</strong><span class="award-meta"><span class="award-dates">Jun 2026 – May 2027</span><span class="award-role">Co-PI</span></span><a class="award-project page-scroll" href="#mechanistic">Related research →</a></li>
+<li><span class="award-sponsor">NIH/NIDCD · R01</span><strong>A Collaborative Search for New Genes for Non-Syndromic Deafness</strong><span class="award-meta"><span class="award-dates">Sep 2026 – Aug 2031</span><span class="award-role">Co-I</span></span><a class="award-project page-scroll" href="#rare">Related research →</a></li>
+<li><span class="award-sponsor">NIH/NINDS · R21</span><strong>Mechanistic Modulation of HIV-Associated Peripheral Neuropathy in Older Adults via Auricular Vagus Nerve Stimulation</strong><span class="award-meta"><span class="award-dates">Sep 2026 – Aug 2028</span><span class="award-role">Co-I</span></span><a class="award-project page-scroll" href="#vagus">Related research →</a></li>
+<li><span class="award-sponsor">University of Miami · Team Science</span><strong>Investigating the Complex Genetics of Neural Tube Defects Across Understudied Ancestries</strong><span class="award-meta"><span class="award-dates">Sep 2026 – Aug 2027</span><span class="award-role">Co-PI</span></span><a class="award-project page-scroll" href="#ntd">Related research →</a></li>
+<li><span class="award-sponsor">NIH/NINDS · R01NS134938</span><strong>Poison exons in neurodevelopment and disease</strong><span class="award-meta"><span class="award-dates">Jun 2024 – May 2029</span><span class="award-role">Subaward PI</span></span><a class="award-project page-scroll" href="#poison">Related research →</a></li>
+<li><span class="award-sponsor">NIH/NINDS · R01NS072248</span><strong>Genome Studies in Hereditary Spastic Paraplegia – Beyond the Exome</strong><span class="award-meta"><span class="award-dates">Mar 2022 – Feb 2027</span><span class="award-role">Co-I</span></span><a class="award-project page-scroll" href="#rare">Related research →</a></li>
+</ul></div>
+<details class="award-disclosure funding-panel"><summary>Completed awards (9)</summary><ul class="award-list">
+<li><span class="award-sponsor">Sylvester Comprehensive Cancer Center · Survivorship Pilot Award</span><strong>Feasibility of Self-Applied Vagus Nerve Stimulation for Chemotherapy Induced Peripheral Neuropathy</strong><span class="award-meta"><span class="award-dates">Sep 2025 – Aug 2026</span><span class="award-role">Co-PI</span></span><a class="award-project page-scroll" href="#vagus">Related research →</a></li>
+<li><span class="award-sponsor">Coins for Alzheimer’s Research Trust (CART)</span><strong>Understanding Alzheimer disease: Exploring genetic and non-genetic factors in risk and protection</strong><span class="award-meta"><span class="award-dates">Jul 2024 – Jun 2026</span><span class="award-role">Co-I</span></span><a class="award-project page-scroll" href="#alzheimer">Related research →</a></li>
+<li><span class="award-sponsor">University of Miami · U-LINK AI</span><strong>Using AI to Predict Real Time Speech and Dis/Ability in Diverse Inclusive Preschool Classrooms</strong><span class="award-meta"><span class="award-dates">Jan 2024 – May 2026</span><span class="award-role">PI</span></span><a class="award-project page-scroll" href="#preschool">Related research →</a></li>
+<li><span class="award-sponsor">University of Miami · Provost’s Research Award</span><strong>Devising interpretable biologically-inspired AI techniques for medical imaging</strong><span class="award-meta"><span class="award-dates">Jun 2024 – May 2025</span><span class="award-role">PI</span></span><a class="award-project page-scroll" href="#astrocytes">Related research →</a></li>
+<li><span class="award-sponsor">University of Miami · IDSC Expanding the Use of Collaborative Data Science at UM</span><strong>Deep learning and explainable AI to improve race-bias in the treatment of breast cancer</strong><span class="award-meta"><span class="award-dates">Jan – Dec 2023</span><span class="award-role">PI</span></span></li>
+<li><span class="award-sponsor">Microsoft · Cloud resources</span><strong>Computational resources on the cloud for preliminary data generation</strong><span class="award-meta"><span class="award-dates">Jan – Dec 2023</span><span class="award-role">PI</span></span></li>
+<li><span class="award-sponsor">NanoString · GeoMx Whole Transcriptome Atlas Grant (in-kind)</span><strong>Machine learning to study and improve race-bias in the treatment of breast cancer</strong><span class="award-meta"><span class="award-dates">Jan – Dec 2023</span><span class="award-role">PI</span></span></li>
+<li><span class="award-sponsor">NSF · IUCRC Phase I (2310807)</span><strong>Center for Accelerated Real Time Analytics (CARTA): Genotype-aware Consumer Product Recommendation System</strong><span class="award-meta"><span class="award-dates">May 2021 – Apr 2023</span><span class="award-role">Project PI</span></span></li>
+<li><span class="award-sponsor">NIH/NINDS · U54NS117170</span><strong>Epilepsy Multiplatform Variant Prediction (EpiMVP)</strong><span class="award-meta"><span class="award-dates">Sep 2020 – Jul 2025</span><span class="award-role">Subaward PI</span></span><a class="award-project page-scroll" href="#epipred">Related research →</a></li>
+</ul>
+</details>
+<details class="award-disclosure funding-panel"><summary>Additional earlier research support (3)</summary><ul class="award-list">
+<li><span class="award-sponsor">NIH</span><strong>Progenitor regulation underlying cortical interneuron specification</strong><span class="award-meta"><span class="award-dates">2018–2023</span><span class="award-role">Key Personnel</span></span><a class="award-project page-scroll" href="#neurodevelopment">Related research →</a></li>
+<li><span class="award-sponsor">NIH</span><strong>Risk Genes and Environmental Interactions in Neural Tube Defects</strong><span class="award-meta"><span class="award-dates">2018–2023</span><span class="award-role">Researcher</span></span><a class="award-project page-scroll" href="#ntd">Related research →</a></li>
+<li><span class="award-sponsor">Sackler Research Grant</span><strong>Hybrid sequencing for improved genetic diagnosis in clinical settings</strong><span class="award-meta"><span class="award-dates">2019–2020</span><span class="award-role">PI</span></span></li>
+</ul>
+</details>
+<p class="funding-note">Award status as of December 2026. Roles refer to Dr. Aguiar-Pulido's participation.</p>
+</div></div></div>
+</section>
+<section class="members-section" id="members">
+<div class="container">
+<div class="text-center"><h2 class="section-heading">Members</h2><hr class="primary"/></div>
+<div class="pi-profile">
+<img alt="Vanessa Aguiar-Pulido, Ph.D." class="member-photo" data-photo-path="img/members/vanessa-aguiar-pulido.jpg" height="112" src="img/members/vanessa-aguiar-pulido.jpg" width="112"/>
+<div class="pi-info"><h3>Vanessa Aguiar-Pulido, Ph.D.</h3><p class="text-primary member-role">Principal Investigator</p><p>Assistant Professor of Computer Science and Informatics &amp; Health Data Science at the University of Miami; Member of Sylvester Comprehensive Cancer Center and the Frost Institute for Data Science and Computing. Adjunct Assistant Professor of Neuroscience at Weill Cornell Medicine.</p><p><span class="pi-email">vanessa [at] cs.miami.edu</span> · <a href="https://www.linkedin.com/in/vanessaaguiarpulido" rel="noopener" target="_blank">LinkedIn</a></p></div></div>
+<div class="member-outline"><h3 class="member-group">Current Members</h3><div class="member-grid">
+<article class="member-profile"><img alt="Gianluca Pizzuti" class="member-photo" data-photo-path="img/members/gianluca-pizzuti.jpg" height="86" src="img/members/gianluca-pizzuti.jpg" width="86"/><h4>Gianluca Pizzuti</h4><p class="member-role text-primary">Research Associate · M.S. in Computer Science</p><p>Machine learning to investigate radiotherapy-related toxicity and explainable AI (XAI).</p></article>
+<article class="member-profile"><img alt="Nicolas Echevarrieta-Catalan" class="member-photo portrait-inset" data-photo-path="img/members/nicolas-echevarrieta-catalan.jpg" height="86" src="img/members/nicolas-echevarrieta-catalan.jpg" width="86"/><h4>Nicolas Echevarrieta-Catalan</h4><p class="member-role text-primary">Ph.D. student · Computer Science, University of Miami</p><p>Deep learning, explainable AI and biologically inspired approaches for cancer research.</p></article>
+<article class="member-profile"><img alt="Stephanie Kim" class="member-photo" data-photo-path="img/members/stephanie-kim.jpg" height="86" src="img/members/stephanie-kim.jpg" width="86"/><h4>Stephanie Kim</h4><p class="member-role text-primary">Ph.D. student (co-advised) · Human Genetics and Genomics, University of Miami</p><p>Deciphering the dark genome and cancer vulnerabilities through intronic variation and RNA splicing.</p></article>
+<article class="member-profile"><img alt="Diane Wallace" class="member-photo" data-photo-path="img/members/diane-wallace.jpg" height="86" src="img/members/diane-wallace.jpg" width="86"/><h4>Diane Wallace</h4><p class="member-role text-primary">Undergraduate student · Computer Science</p><p>Investigating repeat expansions in epilepsy and neural tube defects (NTDs).</p></article>
+<article class="member-profile"><img alt="Lori Quesada" class="member-photo" data-photo-path="img/members/lori-quesada.jpg" height="86" src="img/members/lori-quesada.jpg" width="86"/><h4>Lori Quesada</h4><p class="member-role text-primary">M.S. in Genomic Medicine · Currently in medical residency</p><p>Investigating short tandem repeats (STRs) and repeat expansions in epilepsy.</p></article>
+</div></div>
+<div class="member-outline"><h3 class="member-group alumni-heading" id="former-members">Former Members</h3><div class="member-grid alumni-grid">
+<article class="member-profile"><img alt="Sarah Fazal" class="member-photo" data-photo-path="img/members/sarah-fazal.jpg" height="86" src="img/members/sarah-fazal.jpg" width="86"/><h4>Sarah Fazal</h4><p class="member-role text-primary">Postdoctoral researcher · Biomedical AI</p><p>Computational genomics and AI-based behavioral phenotyping.</p></article>
+<article class="member-profile"><img alt="Ana Ribas Rodriguez" class="member-photo" data-photo-path="img/members/ana-ribas-rodriguez.jpg" height="86" src="img/members/ana-ribas-rodriguez.jpg" width="86"/><h4>Ana Ribas Rodriguez</h4><p class="member-role text-primary">Visiting researcher · Ph.D. student in Computer Science</p><p>Neuron–astrocyte neural networks for image analysis and interpretable AI.</p></article>
+<article class="member-profile"><img alt="Amanda Zint" class="member-photo" style="object-position: 50% 0%;" data-photo-path="img/members/amanda-zint.jpg" height="86" src="img/members/amanda-zint.jpg" width="86"/><h4>Amanda Zint</h4><p class="member-role text-primary">M.S. in Neuroscience</p><p>Interneuron cell fate across neurodevelopment and spinal cord injury.</p></article>
+<article class="member-profile"><img alt="Alexander Claman" class="member-photo" data-photo-path="img/members/alexander-claman.jpg" height="86" src="img/members/alexander-claman.jpg" width="86"/><h4>Alexander Claman</h4><p class="member-role text-primary">M.S. in Computer Science</p><p>Explainable AI for biomedical image analysis.</p></article>
+<article class="member-profile"><img alt="Sophia Zorek" class="member-photo" style="object-position: 50% 0%;" data-photo-path="img/members/sophia-zorek.jpg" height="86" src="img/members/sophia-zorek.jpg" width="86"/><h4>Sophia Zorek</h4><p class="member-role text-primary">M.S. student · Mathematics</p><p>Few-shot image classification for rare ocular diseases.</p></article>
+<article class="member-profile"><img alt="Michela Effendie" class="member-photo" data-photo-path="img/members/michela-effendie.jpg" height="86" src="img/members/michela-effendie.jpg" width="86"/><h4>Michela Effendie</h4><p class="member-role text-primary">M.S. student · Data Science</p><p>Multimodal AI for multi-class skin disease classification.</p></article>
+<article class="member-profile"><img alt="Güray Gür" class="member-photo" data-photo-path="img/members/guray-gur.jpg" height="86" src="img/members/guray-gur.jpg" width="86"/><h4>Güray Gür</h4><p class="member-role text-primary">M.S. student · Data Science</p><p>Explainable AI (XAI).</p></article>
+<article class="member-profile"><img alt="Alicem Koyun" class="member-photo" style="object-position: 50% 0%;" data-photo-path="img/members/alicem-koyun.jpg" height="86" src="img/members/alicem-koyun.jpg" width="86"/><h4>Alicem Koyun</h4><p class="member-role text-primary">M.S. student · Computer Science</p><p>Early detection of radiation necrosis using foundation models.</p></article>
+<article class="member-profile"><img alt="Nicholas Solage" class="member-photo" data-photo-path="img/members/nicholas-solage.jpg" height="86" src="img/members/nicholas-solage.jpg" width="86"/><h4>Nicholas Solage</h4><p class="member-role text-primary">Undergraduate student · Computer Science</p><p>Few-shot learning for biomedical image analysis.</p></article>
+<article class="member-profile"><img alt="Alicia Bilbao Martinez" class="member-photo" data-photo-path="img/members/alicia-bilbao-martinez.jpg" data-photo-source="Provided by lab PI" height="86" src="img/members/alicia-bilbao-martinez.jpg" width="86"/><h4>Alicia Bilbao Martinez</h4><p class="member-role text-primary">Undergraduate student · Computer Science</p><p>Biomedical image analysis.</p></article>
+<article class="member-profile"><img alt="Cole Foster" class="member-photo" data-photo-path="img/members/cole-foster.jpg" height="86" src="img/members/cole-foster.jpg" width="86"/><h4>Cole Foster</h4><p class="member-role text-primary">Undergraduate student · Computer Science</p><p>Mechanistic interpretability of AI models.</p></article>
+<article class="member-profile"><img alt="Noah Jaccard" class="member-photo" data-photo-path="img/members/noah-jaccard.jpg" height="86" src="img/members/noah-jaccard.jpg" width="86"/><h4>Noah Jaccard</h4><p class="member-role text-primary">Undergraduate student · Computer Science</p><p>Genotype-aware skin care recommendation systems.</p></article>
+</div></div>
+</div>
+</section>
+<!-- jQuery -->
+<script src="js/jquery.js"></script>
+<!-- Bootstrap Core JavaScript -->
+<script src="js/bootstrap.min.js"></script>
+<!-- Plugin JavaScript -->
+<script src="js/jquery.easing.min.js"></script>
+<script src="js/jquery.fittext.js"></script>
+<script src="js/wow.min.js"></script>
+<!-- Custom Theme JavaScript -->
+<script src="js/creative.js"></script>
 </body>
-
 </html>
