@@ -1,3 +1,3 @@
 # vaguiarpulido.github.io
 
-This is my own personal website.
+This is the Data Science and Computational Biology Lab website.
